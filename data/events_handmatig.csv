@@ -1,33 +1,97 @@
 datum,naam,type,locatie,afstand_schatting
-2026-09-08,Amsterdam Fringe Festival,festival,diverse locaties Amsterdam,stad-breed
-2026-09-09,Amsterdam Fringe Festival,festival,diverse locaties Amsterdam,stad-breed
-2026-09-10,Amsterdam Fringe Festival,festival,diverse locaties Amsterdam,stad-breed
-2026-09-11,Amsterdam Fringe Festival,festival,diverse locaties Amsterdam,stad-breed
-2026-09-12,Amsterdam Fringe Festival,festival,diverse locaties Amsterdam,stad-breed
-2026-09-12,Open Monumentendag,feestdag,Amsterdam (meerdere locaties),stad-breed
-2026-09-12,Parels van de Stad,festival,Riekerhaven Amsterdam-West,ver weg
-2026-09-13,Amsterdam Fringe Festival,festival,diverse locaties Amsterdam,stad-breed
-2026-09-13,Open Monumentendag,feestdag,Amsterdam (meerdere locaties),stad-breed
-2026-09-13,Parels van de Stad,festival,Riekerhaven Amsterdam-West,ver weg
-2026-09-17,TAPT Festival,festival,Flevopark Amsterdam-Oost,ver weg
-2026-09-18,TAPT Festival,festival,Flevopark Amsterdam-Oost,ver weg
-2026-09-19,TAPT Festival,festival,Flevopark Amsterdam-Oost,ver weg
-2026-09-19,Dam tot Damloop,overig,Dam Amsterdam tot Zaandam,stad-breed
-2026-09-19,IJ-Hallen,markt,NDSM-werf Amsterdam-Noord,ver weg
-2026-09-20,Dam tot Damloop,overig,Dam Amsterdam tot Zaandam,stad-breed
-2026-09-20,IJ-Hallen,markt,NDSM-werf Amsterdam-Noord,ver weg
-2026-09-20,Sloterplas Festival,festival,Sloterplas Amsterdam-West,ver weg
-2026-09-26,Ambacht in Beeld,markt,Amsterdam centrum,stad-breed
-2026-09-27,Ambacht in Beeld,markt,Amsterdam centrum,stad-breed
-2026-10-10,IJ-Hallen,markt,NDSM-werf Amsterdam-Noord,ver weg
-2026-10-10,Cinekid,festival,diverse locaties Amsterdam,stad-breed
-2026-10-11,IJ-Hallen,markt,NDSM-werf Amsterdam-Noord,ver weg
-2026-10-15,TCS Amsterdam Marathon Expo,overig,RAI Amsterdam,ver weg
-2026-10-17,Amsterdam Marathon weekend (diverse routes),overig,Olympisch Stadion/Vondelpark/Amstel,stad-breed
-2026-10-18,TCS Amsterdam Marathon,overig,Olympisch Stadion/Vondelpark/Amstel,stad-breed
-2026-10-21,Amsterdam Dance Event,festival,diverse locaties Amsterdam,stad-breed
-2026-10-22,Amsterdam Dance Event,festival,diverse locaties Amsterdam,stad-breed
-2026-10-23,Amsterdam Dance Event,festival,diverse locaties Amsterdam,stad-breed
-2026-10-24,Amsterdam Dance Event,festival,diverse locaties Amsterdam,stad-breed
-2026-10-25,Amsterdam Dance Event,festival,diverse locaties Amsterdam,stad-breed
-2026-10-25,Cinekid,festival,diverse locaties Amsterdam,stad-breed
+2026-12-01,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-02,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-03,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-04,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-05,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-06,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-07,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-08,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-09,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-10,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-11,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-12,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-13,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-14,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-15,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-16,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-17,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-18,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-19,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-20,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-21,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-22,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-23,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-24,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-25,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-26,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-27,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-28,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-29,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-30,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-31,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-01,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-02,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-03,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-04,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-05,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-06,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-07,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-08,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-09,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-10,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-11,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2027-01-12,Amsterdam Light Festival,festival,diverse locaties/grachten Amsterdam,stad-breed
+2026-12-03,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-04,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-05,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-06,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-07,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-08,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-09,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-10,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-11,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-12,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-13,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-14,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-15,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-16,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-17,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-18,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-19,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-20,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-21,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-22,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-23,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-24,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-25,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-26,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-27,Christmas Village Museumplein,markt,Museumplein Amsterdam,ver weg
+2026-12-17,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-18,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-19,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-20,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-21,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-22,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-23,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-24,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-25,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-26,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-27,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-28,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-29,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-30,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-31,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2027-01-01,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2027-01-02,Het Amsterdamse Winterparadijs,festival,RAI Amsterdam,ver weg
+2026-12-12,Duurzame Kerstmarkt De Ceuvel,markt,De Ceuvel Amsterdam-Noord,ver weg
+2026-12-13,Duurzame Kerstmarkt De Ceuvel,markt,De Ceuvel Amsterdam-Noord,ver weg
+2026-12-19,Duurzame Kerstmarkt De Ceuvel,markt,De Ceuvel Amsterdam-Noord,ver weg
+2026-12-20,Duurzame Kerstmarkt De Ceuvel,markt,De Ceuvel Amsterdam-Noord,ver weg
+2026-12-20,Funky Xmas Market,markt,Westergasfabriek/Westerpark Amsterdam,ver weg
+2026-12-20,Pure Markt Wintereditie,markt,Park Frankendael Amsterdam-Oost,ver weg
+2026-12-05,Sinterklaasavond (Pakjesavond),feestdag,heel Nederland,stad-breed
+2026-12-25,Eerste Kerstdag,feestdag,heel Nederland,stad-breed
+2026-12-26,Tweede Kerstdag,feestdag,heel Nederland,stad-breed
+2026-12-31,Oudjaarsavond / Jaarwisseling (incl. vuurwerkshow Museumplein),feestdag,Amsterdam (stadsbreed),stad-breed
+2027-01-01,Nieuwjaarsdag,feestdag,heel Nederland,stad-breed
